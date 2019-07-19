@@ -2,4 +2,4 @@
 
 ***
 ## Python
-* [Test](lab6)
+* [Test](/lab6)
